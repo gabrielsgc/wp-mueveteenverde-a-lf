@@ -1,0 +1,19 @@
+<header class="mev-header">
+  <div class="mev-header__inner">
+    <a class="mev-header__logo" href="/">
+      <img src="${configuration.logoUrl}" alt="Muévete en Verde" />
+    </a>
+    <nav class="mev-header__nav" aria-label="Principal">
+      <ul>
+        [#list nav_items as item]
+          <li class="${item.isSelected()?then('active', '')}">
+            <a href="${item.getURL()}">${item.getName()}</a>
+          </li>
+        [/#list]
+      </ul>
+    </nav>
+    <button class="mev-header__toggle" aria-label="Abrir menú" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>

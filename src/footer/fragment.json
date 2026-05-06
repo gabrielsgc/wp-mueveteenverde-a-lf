@@ -1,0 +1,8 @@
+{
+  "cssPath": "main.css",
+  "htmlPath": "index.html",
+  "jsPath": "",
+  "configurationPath": "configuration.json",
+  "name": "Footer",
+  "type": "component"
+}

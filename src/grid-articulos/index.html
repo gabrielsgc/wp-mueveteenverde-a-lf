@@ -1,0 +1,27 @@
+<section class="grid-articulos">
+  <h2 class="grid-articulos__heading">${configuration.titulo}</h2>
+  <div class="grid-articulos__grid">
+    [#list entries as entry]
+      <article class="grid-articulos__item">
+        <a href="${entry.getURL(themeDisplay)}">
+          <div class="grid-articulos__img-wrap">
+            <img
+              src="${entry.getPreviewImageURL(themeDisplay)}"
+              alt="${entry.getTitle(locale)}"
+              loading="lazy"
+            />
+          </div>
+          <div class="grid-articulos__body">
+            <span class="grid-articulos__cat">
+              [#if entry.getAssetCategories()?has_content]
+                ${entry.getAssetCategories()[0].getTitle(locale)}
+              [/#if]
+            </span>
+            <h3 class="grid-articulos__title">${entry.getTitle(locale)}</h3>
+            <p class="grid-articulos__summary">${entry.getSummary(locale)}</p>
+          </div>
+        </a>
+      </article>
+    [/#list]
+  </div>
+</section>

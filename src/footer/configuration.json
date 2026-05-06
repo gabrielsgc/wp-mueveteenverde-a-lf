@@ -1,0 +1,30 @@
+{
+  "fieldSets": [
+    {
+      "fields": [
+        {
+          "dataType": "string",
+          "defaultValue": "Muévete en Verde",
+          "label": "Nombre del sitio",
+          "name": "siteName",
+          "type": "text"
+        },
+        {
+          "dataType": "string",
+          "defaultValue": "",
+          "label": "URL del logo",
+          "name": "logoUrl",
+          "type": "text"
+        },
+        {
+          "dataType": "string",
+          "defaultValue": "IBERDROLA Copyright © 2018",
+          "label": "Copyright",
+          "name": "copyright",
+          "type": "text"
+        }
+      ],
+      "label": "Configuración"
+    }
+  ]
+}

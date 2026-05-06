@@ -1,0 +1,11 @@
+{
+  "name": "wp-mueveteenverde-a-lf",
+  "version": "1.0.0",
+  "description": "Liferay fragments migrados desde mueveteenverde.es (WordPress)",
+  "scripts": {
+    "compress": "npx liferay-npm-bundler"
+  },
+  "devDependencies": {
+    "@liferay/npm-scripts": "^4.0.0"
+  }
+}

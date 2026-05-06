@@ -1,0 +1,30 @@
+{
+  "fieldSets": [
+    {
+      "fields": [
+        {
+          "dataType": "string",
+          "defaultValue": "SÍGUENOS EN NUESTRAS REDES SOCIALES",
+          "label": "Título",
+          "name": "titulo",
+          "type": "text"
+        },
+        {
+          "dataType": "string",
+          "defaultValue": "mueveteenverde",
+          "label": "Usuario de Twitter",
+          "name": "usuario",
+          "type": "text"
+        },
+        {
+          "dataType": "string",
+          "defaultValue": "500",
+          "label": "Altura del widget (px)",
+          "name": "altura",
+          "type": "text"
+        }
+      ],
+      "label": "Configuración"
+    }
+  ]
+}

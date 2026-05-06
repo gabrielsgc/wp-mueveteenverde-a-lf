@@ -1,0 +1,39 @@
+.hero-destacados__grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.5rem;
+}
+
+.hero-destacados__item a {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+}
+
+.hero-destacados__img-wrap img {
+  width: 100%;
+  aspect-ratio: 16/9;
+  object-fit: cover;
+}
+
+.hero-destacados__body {
+  padding: 0.75rem 0;
+}
+
+.hero-destacados__cat {
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: #4caf50;
+}
+
+.hero-destacados__title {
+  font-size: 1.1rem;
+  margin: 0.25rem 0 0;
+}
+
+@media (max-width: 768px) {
+  .hero-destacados__grid {
+    grid-template-columns: 1fr;
+  }
+}

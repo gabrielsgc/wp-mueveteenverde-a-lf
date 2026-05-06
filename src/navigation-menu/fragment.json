@@ -1,0 +1,8 @@
+{
+  "cssPath": "main.css",
+  "htmlPath": "index.html",
+  "jsPath": "main.js",
+  "configurationPath": "configuration.json",
+  "name": "Navigation Menu",
+  "type": "component"
+}

@@ -1,0 +1,16 @@
+{
+  "fieldSets": [
+    {
+      "fields": [
+        {
+          "dataType": "string",
+          "defaultValue": "MUÉVETE EN VERDE",
+          "label": "Título de sección",
+          "name": "titulo",
+          "type": "text"
+        }
+      ],
+      "label": "Configuración"
+    }
+  ]
+}

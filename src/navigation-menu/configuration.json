@@ -1,0 +1,16 @@
+{
+  "fieldSets": [
+    {
+      "fields": [
+        {
+          "dataType": "string",
+          "defaultValue": "",
+          "label": "URL del logo",
+          "name": "logoUrl",
+          "type": "text"
+        }
+      ],
+      "label": "Configuración"
+    }
+  ]
+}

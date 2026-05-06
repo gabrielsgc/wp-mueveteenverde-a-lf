@@ -1,0 +1,15 @@
+.twitter-widget {
+  padding: 2rem 1rem;
+  text-align: center;
+}
+
+.twitter-widget__heading {
+  font-size: 1.5rem;
+  text-transform: uppercase;
+  margin-bottom: 1.5rem;
+}
+
+.twitter-widget__embed {
+  max-width: 600px;
+  margin: 0 auto;
+}

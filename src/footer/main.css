@@ -1,0 +1,40 @@
+.mev-footer {
+  background: #1a1a1a;
+  color: #ccc;
+  padding: 2rem 1rem;
+}
+
+.mev-footer__inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1.5rem;
+}
+
+.mev-footer__logo img {
+  height: 36px;
+  filter: brightness(0) invert(1);
+}
+
+.mev-footer__nav {
+  display: flex;
+  gap: 1.5rem;
+}
+
+.mev-footer__nav a {
+  color: #ccc;
+  text-decoration: none;
+  font-size: 0.875rem;
+}
+
+.mev-footer__nav a:hover {
+  color: #fff;
+}
+
+.mev-footer__copy {
+  font-size: 0.8rem;
+  margin: 0;
+  margin-left: auto;
+}

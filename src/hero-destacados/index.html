@@ -1,0 +1,25 @@
+<section class="hero-destacados">
+  <div class="hero-destacados__grid">
+    [#list entries as entry]
+      <article class="hero-destacados__item">
+        <a href="${entry.getURL(themeDisplay)}">
+          <div class="hero-destacados__img-wrap">
+            <img
+              src="${entry.getPreviewImageURL(themeDisplay)}"
+              alt="${entry.getTitle(locale)}"
+              loading="lazy"
+            />
+          </div>
+          <div class="hero-destacados__body">
+            <span class="hero-destacados__cat">
+              [#if entry.getAssetCategories()?has_content]
+                ${entry.getAssetCategories()[0].getTitle(locale)}
+              [/#if]
+            </span>
+            <h3 class="hero-destacados__title">${entry.getTitle(locale)}</h3>
+          </div>
+        </a>
+      </article>
+    [/#list]
+  </div>
+</section>
